@@ -5,6 +5,9 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Рандомайзер Онлайн — Колесо фортуны, генератор чисел и выбор победителя",
   description: "Бесплатные онлайн-генераторы решений: крутить колесо фортуны со своими вариантами, выбрать победителя конкурса по списку, случайные числа без повторов и выбор фильма на вечер.",
+  verification: {
+    yandex: "c3c7b684b296b33d",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
