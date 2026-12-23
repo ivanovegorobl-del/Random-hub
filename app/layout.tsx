@@ -4,7 +4,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Рандомайзер Онлайн — Колесо фортуны, генератор чисел и выбор победителя",
-  description: "Бесплатные онлайн-генераторы решений: крутить колесо фортуны со своими вариантами, выбрать победителя конкурса по списку, случайные числа без повторов и выбор фильма на вечер.",
+  description: "Бесплатные онлайн-генераторы решений: крутить колесо фортуны со своими вариантами, выбрать победителя конкурса по списку, случайные числа без повторов, монетка, кубики и выбор фильма на вечер.",
   verification: {
     yandex: "c3c7b684b296b33d",
   },
@@ -28,6 +28,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               </Link>
               <Link href="/" className="px-3 py-1.5 rounded-lg bg-zinc-800 hover:bg-zinc-700 transition">
                 Случайные числа
+              </Link>
+              <Link href="/coin" className="px-3 py-1.5 rounded-lg bg-zinc-800 hover:bg-zinc-700 transition">
+                Монетка и кубики
               </Link>
               <Link href="/movie" className="px-3 py-1.5 rounded-lg bg-zinc-800 hover:bg-zinc-700 transition">
                 Фильм на вечер
