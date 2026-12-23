@@ -34,7 +34,7 @@ export default function HomePage() {
   return (
     <div className="space-y-8">
       <section className="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 space-y-5">
-        <h1 className="text-2xl font-bold">Генератор случайных чисел</h1>
+        <h1 className="text-2xl font-bold">Генератор случайных чисел онлайн без повторов</h1>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <label className="space-y-1 text-sm text-zinc-400">
             <span>От</span>
@@ -86,6 +86,21 @@ export default function HomePage() {
           <div className="font-semibold text-lg mb-1">🎬 Фильм на вечер</div>
           <p className="text-sm text-zinc-400">Подбор случайного фильма с высоким рейтингом под ваше настроение.</p>
         </Link>
+      </section>
+
+      <section className="bg-zinc-900/50 border border-zinc-800/80 rounded-2xl p-6 space-y-4 text-sm text-zinc-400">
+        <h2 className="text-lg font-semibold text-zinc-200">О генераторе случайных чисел и частые вопросы (FAQ)</h2>
+        <p>Бесплатный онлайн-рандомайзер помогает мгновенно получить одно или несколько случайных чисел в заданном диапазоне. Подходит для проведения розыгрышей по номерам комментариев, жеребьёвок, настольных игр и учебных задач.</p>
+        <div className="space-y-3 pt-2">
+          <div>
+            <h3 className="font-medium text-zinc-200">Как работает режим без повторений?</h3>
+            <p>При включённой галочке «Исключить повторения» алгоритм перемешивает все числа в указанном интервале и выдаёт уникальные значения — одно и то же число не выпадет дважды за одну генерацию.</p>
+          </div>
+          <div>
+            <h3 className="font-medium text-zinc-200">Можно ли использовать генератор для розыгрышей в соцсетях?</h3>
+            <p>Да, просто укажите диапазон от 1 до общего числа участников и нажмите «Сгенерировать». Все вычисления происходят мгновенно прямо в вашем браузере.</p>
+          </div>
+        </div>
       </section>
     </div>
   );
